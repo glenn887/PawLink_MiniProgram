@@ -1,0 +1,134 @@
+.container {
+  padding: 20rpx;
+  background: #f5f5f5;
+  min-height: 100vh;
+  padding-bottom: 140rpx;
+}
+
+/* 商品图片区域 */
+.goods-image-wrapper {
+  position: relative;
+  background: #fff;
+  border-radius: 20rpx;
+  overflow: hidden;
+  margin-bottom: 30rpx;
+}
+
+.goods-img {
+  width: 100%;
+  height: 400rpx;
+  display: block;
+}
+
+.image-placeholder {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f5f5;
+  color: #999;
+  font-size: 28rpx;
+}
+
+.goods-info { margin-bottom: 30rpx; }
+.goods-name {
+  display: block;
+  font-size: 36rpx;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+.goods-price { font-size: 32rpx; color: #FFB800; font-weight: bold; }
+
+/* 商品介绍区域 */
+.goods-desc {
+  background: #fff;
+  padding: 30rpx;
+  border-radius: 20rpx;
+  margin-bottom: 50rpx;
+}
+
+.desc-title {
+  display: block;
+  font-size: 32rpx;
+  color: #333;
+  margin-bottom: 20rpx;
+  font-weight: bold;
+}
+
+.desc-content {
+  font-size: 28rpx;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* 商品海报 */
+.desc-poster {
+  width: 100%;
+  border-radius: 10rpx;
+  margin-bottom: 20rpx;
+}
+
+/* 空状态 */
+.desc-empty {
+  display: block;
+  font-size: 26rpx;
+  color: #999;
+  text-align: center;
+  padding: 40rpx 0;
+}
+
+/* 底部按钮 */
+.btn-group {
+  display: flex;
+  gap: 16rpx;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #fff;
+  padding: 20rpx;
+  box-shadow: 0 -2rpx 10rpx rgba(0, 0, 0, 0.1);
+  z-index: 100;
+  align-items: center;
+}
+.btn-collect-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.btn-collect {
+  font-size: 56rpx;
+  line-height: 1;
+  color: #999;
+}
+.btn-collect.collected {
+  color: #FFB800;
+}
+.btn-collect-text {
+  font-size: 20rpx;
+  color: #666;
+  margin-top: 4rpx;
+}
+.btn-group button {
+  flex: 1;
+  height: 88rpx;
+  line-height: 88rpx;
+  font-size: 32rpx;
+  border: none;
+  border-radius: 44rpx;
+  text-align: center;
+  padding-top: 4rpx;
+}
+.btn-secondary {
+  background: #FFE8A3;
+  color: #fff;
+}
+.btn-primary {
+  background: #FFB800;
+  color: #fff;
+}

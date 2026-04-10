@@ -1,0 +1,153 @@
+/* 轮播图样式 */
+.banner-swiper {
+  height: 320rpx;
+  margin-bottom: 30rpx;
+}
+.banner-image {
+  width: 100%;
+  height: 320rpx;
+}
+
+/* 欢迎文字样式 */
+.welcome-section {
+  text-align: center;
+  padding: 30rpx 20rpx 40rpx;
+}
+.welcome-title {
+  display: block;
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #FF9F43;
+  margin-bottom: 16rpx;
+}
+.welcome-subtitle {
+  display: block;
+  font-size: 28rpx;
+  color: #666;
+}
+
+.banner-item {
+  background: linear-gradient(90deg, #FFE8A3, #FFD166);
+  color: #333;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32rpx;
+  border-radius: 20rpx;
+}
+.article-list { margin-bottom: 40rpx; }
+.article-item {
+  background: #FFE8A3;
+  padding: 30rpx;
+  border-radius: 20rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+.article-title { font-size: 30rpx; color: #333; }
+.article-arrow { font-size: 32rpx; color: #999; }
+
+/* ============== 功能按钮区（核心样式修改） ============== */
+.func-container {
+  display: flex;
+  padding: 20rpx 30rpx;
+  gap: 16rpx; /* 左右区块之间的间距，可自定义 */
+  align-items: stretch; /* 关键：让左右区块高度自动拉伸对齐 */
+  /* 可选：固定总高度，让布局更稳定，可自行调整数值 */
+  min-height: 240rpx; 
+}
+
+/* 左侧大按钮：上传图片 */
+.func-left {
+  flex: 1.2; /* 左侧占比更大，实现"按钮大一点"，可调整数值（1.3更大/1.1更小） */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #FFE8A3;
+  border-radius: 8rpx;
+  padding: 20rpx 0;
+}
+.upload-icon {
+  width: 120rpx;
+  height: 120rpx;
+  margin-bottom: 16rpx;
+}
+
+/* 右侧容器：包裹上下两个按钮 */
+.func-right-container {
+  flex: 1; /* 右侧总占比，与左侧1.2对应，左侧更宽 */
+  display: flex;
+  flex-direction: column; /* 垂直排列 */
+  gap: 16rpx; /* 上下两个按钮之间的间距，可自定义 */
+}
+
+/* 右侧两个按钮（我的作品、商城） */
+.func-right-item {
+  flex: 1; /* 两个按钮平分右侧高度，保证高度一致 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FFE8A3;
+  border-radius: 8rpx;
+}
+
+/* 我的作品按钮（带图标） */
+.func-works {
+  flex-direction: row;
+  justify-content: flex-start;
+  padding-left: 30rpx;
+}
+.works-icon {
+  width: 60rpx;
+  height: 60rpx;
+  margin-right: 16rpx;
+}
+
+/* 商城按钮（带图标） */
+.func-mall {
+  flex-direction: row;
+  justify-content: flex-start;
+  padding-left: 30rpx;
+}
+.mall-icon {
+  width: 60rpx;
+  height: 60rpx;
+  margin-right: 16rpx;
+}
+
+/* 功能文字样式（黑色，居中） */
+.func-text {
+  font-size: 32rpx;
+  color: #000000;
+  font-weight: 500;
+}
+
+/* AI萌宠推荐样式 */
+.section-title {
+  font-size: 34rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20rpx;
+  display: block;
+}
+.recommend-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20rpx;
+}
+.recommend-item {
+  background: #fff;
+  border-radius: 20rpx;
+  overflow: hidden;
+  height: 320rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.recommend-item image { 
+  width: 100%;
+  height: auto;
+}

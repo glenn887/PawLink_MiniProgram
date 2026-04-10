@@ -1,0 +1,39 @@
+<view class="container">
+  <!-- 当前账号 -->
+  <view class="section-title">当前登录</view>
+  <view class="current-account">
+    <image class="avatar" src="/images/user.png"></image>
+    <view class="account-info">
+      <text class="account-name">文创用户</text>
+      <text class="account-id">ID: 20260001</text>
+    </view>
+  </view>
+
+  <!-- 其他账号 -->
+  <view class="section-title">其他账号</view>
+  <view class="account-list">
+    <block wx:for="{{accountList}}" wx:key="id">
+      <view class="account-card" bindtap="selectAccount" data-id="{{item.id}}">
+        <image class="avatar" src="{{item.avatar}}"></image>
+        <view class="account-info">
+          <text class="account-name">{{item.name}}</text>
+          <text class="account-id">ID: {{item.id}}</text>
+        </view>
+        <view class="login-btn" bindtap="loginAsAccount" data-id="{{item.id}}" catchtap="catchLogin">
+          <text>登录</text>
+        </view>
+      </view>
+    </block>
+
+    <!-- 添加新账号 -->
+    <view class="add-account" bindtap="addNewAccount">
+      <text class="add-icon">+</text>
+      <text class="add-text">添加新账号</text>
+    </view>
+  </view>
+
+  <!-- 提示 -->
+  <view class="tip">
+    <text class="tip-text">切换账号后，当前账号将自动退出</text>
+  </view>
+</view>

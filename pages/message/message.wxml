@@ -1,0 +1,22 @@
+<view class="container">
+  <!-- 搜索框 -->
+  <view class="search-box">
+    <text class="icon">🔍</text>
+    <input placeholder="搜索消息" class="input" />
+  </view>
+
+  <!-- 消息列表 -->
+  <view class="msg-list">
+    <view class="item" wx:for="{{msgList}}" wx:key="index" bindtap="clickMsg" data-item="{{item}}">
+      <image class="avatar" src="{{item.avatar}}"></image>
+      <view class="content">
+        <text class="title">{{item.title}}</text>
+        <text class="desc">{{item.content}}</text>
+      </view>
+      <view class="right">
+        <text class="time">{{item.time}}</text>
+        <view class="dot" wx:if="{{item.unread}}"></view>
+      </view>
+    </view>
+  </view>
+</view>

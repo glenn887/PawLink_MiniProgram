@@ -1,0 +1,50 @@
+<view class="container">
+  <!-- 商品图片区域 - 后端接口位置 -->
+  <view class="goods-image-wrapper">
+    <image src="{{goods.pic}}" mode="aspectFill" class="goods-img" bindtap="previewImage"></image>
+    <view wx:if="{{!goods.pic}}" class="image-placeholder">
+      <text>商品图片加载中...</text>
+    </view>
+  </view>
+
+  <!-- 商品基本信息 -->
+  <view class="goods-info">
+    <text class="goods-name">{{goods.name}}</text>
+    <text class="goods-price">¥{{goods.price}}</text>
+  </view>
+
+  <!-- 商品介绍区域 - 后端接口位置 -->
+  <view class="goods-desc">
+    <text class="desc-title">商品介绍</text>
+
+    <!-- 如果有海报，优先显示海报 -->
+    <block wx:if="{{goods.descPoster}}">
+      <image
+        src="{{goods.descPoster}}"
+        mode="widthFix"
+        class="desc-poster"
+        bindtap="previewPoster">
+      </image>
+    </block>
+
+    <!-- 如果有文字介绍，显示文字 -->
+    <block wx:if="{{goods.desc}}">
+      <text class="desc-content">{{goods.desc}}</text>
+    </block>
+
+    <!-- 如果既没有海报也没有文字，显示空状态 -->
+    <block wx:if="{{!goods.descPoster && !goods.desc}}">
+      <text class="desc-empty">暂无商品介绍</text>
+    </block>
+  </view>
+</view>
+
+<!-- 底部操作按钮 -->
+<view class="btn-group">
+  <view class="btn-collect-wrapper" bindtap="toggleCollect">
+    <text class="btn-collect {{isCollected ? 'collected' : ''}}">{{isCollected ? '❤️' : '🤍'}}</text>
+    <text class="btn-collect-text">收藏</text>
+  </view>
+  <button class="btn-secondary" bindtap="addToCart">加入购物车</button>
+  <button class="btn-primary" bindtap="buyNow">立即购买</button>
+</view>

@@ -1,0 +1,30 @@
+<view class="container mall-container">
+  <!-- 左侧分类栏 -->
+  <scroll-view class="category-sidebar" scroll-y="true">
+    <view class="category-item {{activeCategory === item ? 'active' : ''}}"
+          wx:for="{{categoryList}}" wx:key="item"
+          bindtap="switchCategory" data-category="{{item}}">
+      {{item}}
+    </view>
+  </scroll-view>
+  <!-- 右侧商品列表 -->
+  <scroll-view class="goods-content" scroll-y="true">
+    <view class="goods-item" wx:for="{{goodsList}}" wx:key="id" bindtap="toDetail" data-id="{{item.id}}">
+      <image src="{{item.pic}}" mode="aspectFill"></image>
+      <view class="goods-info">
+        <text class="goods-name">{{item.name}}</text>
+        <text class="goods-price">¥{{item.price}}</text>
+      </view>
+    </view>
+    <view wx:if="{{goodsList.length === 0}}" class="empty-goods">
+      <text>暂无商品</text>
+    </view>
+  </scroll-view>
+  <!-- 右下角购物车图标 -->
+  <view class="cart-icon" bindtap="toCart">
+    <view class="cart-icon-inner">
+      <text class="cart-icon-text">🛒</text>
+      <view class="cart-badge" wx:if="{{cartNum > 0}}">{{cartNum}}</view>
+    </view>
+  </view>
+</view>

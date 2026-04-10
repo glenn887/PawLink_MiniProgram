@@ -1,0 +1,75 @@
+<view class="container">
+  <!-- 顶部轮播图 -->
+  <swiper 
+  class="banner-swiper" 
+  autoplay="{{true}}" 
+  interval="3000" 
+  duration="500" 
+  circular="{{true}}" 
+  indicator-dots="{{true}}"
+  indicator-color="rgba(255, 255, 255, 0.5)" 
+  indicator-active-color="#fff"
+>
+  <swiper-item>
+    <image class="banner-image" src="/images/hot1.png" mode="widthFix"></image>
+  </swiper-item>
+  <swiper-item>
+    <image class="banner-image" src="/images/hot2.png" mode="widthFix"></image>
+  </swiper-item>
+  <swiper-item>
+    <image class="banner-image" src="/images/hot3.png" mode="widthFix"></image>
+  </swiper-item>
+</swiper>
+
+  <!-- 今日热点（保留） -->
+  <view class="article-list">
+    <view class="article-item" bindtap="toHotArticle">
+      <text class="article-title">今日热点</text>
+      <text class="article-arrow">></text>
+    </view>
+  </view>
+
+  <!-- 功能按钮区（核心布局修改） -->
+  <view class="func-container">
+    <!-- 左侧：上传图片（大按钮）+ 图片 -->
+    <navigator url="/pages/upload/upload" class="func-item func-left" hover-class="none">
+      <image class="upload-icon" src="/images/photo.png" mode="aspectFit"></image>
+      <text class="func-text">上传图片</text>
+    </navigator>
+    <!-- 右侧：上下两个按钮 -->
+    <view class="func-right-container">
+      <navigator url="/pages/myworks/myworks" class="func-item func-right-item func-works" hover-class="none">
+        <image class="works-icon" src="/images/works.png" mode="aspectFit"></image>
+        <text class="func-text">我的作品</text>
+      </navigator>
+      <navigator 
+        url="/pages/mall/mall" 
+        open-type="switchTab" 
+        class="func-item func-right-item func-mall" 
+        hover-class="none"
+      >
+        <image class="mall-icon" src="/images/shop.png" mode="aspectFit"></image>
+        <text class="func-text">商城</text>
+      </navigator>
+    </view>
+  </view>
+
+  <!-- AI萌宠推荐 -->
+  <view class="recommend-section">
+    <text class="section-title">AI萌宠推荐</text>
+    <view class="recommend-grid">
+      <view class="recommend-item">
+        <image src="/images/pet1.png" mode="widthFix"></image>
+      </view>
+      <view class="recommend-item">
+        <image src="/images/pet2.png" mode="widthFix"></image>
+      </view>
+      <view class="recommend-item">
+        <image src="/images/pet3.png" mode="widthFix"></image>
+      </view>
+      <view class="recommend-item">
+        <image src="/images/pet4.png" mode="widthFix"></image>
+      </view>
+    </view>
+  </view>
+</view>

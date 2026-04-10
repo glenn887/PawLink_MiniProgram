@@ -1,0 +1,26 @@
+<view class="container">
+  <!-- 加载状态 -->
+  <view wx:if="{{loading}}" class="loading">
+    <text>加载中...</text>
+  </view>
+
+  <!-- 空状态 -->
+  <view wx:elif="{{workList.length === 0}}" class="empty">
+    <text class="empty-text">暂无上架作品</text>
+    <text class="empty-tip">上传的图片被选中并上架到商城后，将在此显示</text>
+  </view>
+
+  <!-- 作品列表 -->
+  <view wx:else class="works-list">
+    <view class="work-item" wx:for="{{workList}}" wx:key="id" bindtap="previewImage" data-index="{{index}}">
+      <image src="{{item.imageUrl}}" mode="aspectFill" class="work-image"></image>
+      <view class="work-info">
+        <text class="work-title">{{item.title}}</text>
+        <text class="work-time">{{item.createTime}}</text>
+      </view>
+      <view class="work-actions">
+        <button class="btn-download" catchtap="downloadImage" data-index="{{index}}">下载</button>
+      </view>
+    </view>
+  </view>
+</view>

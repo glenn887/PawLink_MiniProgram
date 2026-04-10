@@ -1,0 +1,78 @@
+page{
+  background: #FFF9E6;
+}
+.container{
+  padding: 25rpx;
+}
+
+/* 用户卡片 */
+.user-card{
+  background: #fff;
+  border-radius: 20rpx;
+  padding: 40rpx 30rpx;
+  display: flex;
+  align-items: center;
+  margin-bottom: 30rpx;
+}
+.avatar{
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 50%;
+}
+.info{
+  flex:1;
+  margin-left: 30rpx;
+}
+.name{
+  display: block;
+  font-size: 36rpx;
+  color:#333;
+  margin-bottom: 10rpx;
+}
+.id{
+  font-size: 26rpx;
+  color:#999;
+}
+.arrow{
+  color:#ccc;
+  font-size: 32rpx;
+}
+
+/* 菜单 */
+.menu{
+  background: #fff;
+  border-radius: 20rpx;
+  overflow: hidden;
+  margin-bottom: 40rpx;
+}
+.item{
+  padding: 30rpx;
+  display: flex;
+  justify-content: space-between;
+  font-size: 30rpx;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+.item:last-child{
+  border-bottom: none;
+}
+
+/* 切换账号 */
+.switch-account{
+  background: #fff;
+  color:#FFB800;
+  text-align: center;
+  padding: 30rpx;
+  border-radius: 20rpx;
+  font-size: 32rpx;
+  margin-bottom: 20rpx;
+}
+
+/* 退出 */
+.logout{
+  background: #fff;
+  color:#FFB800;
+  text-align: center;
+  padding: 30rpx;
+  border-radius: 20rpx;
+  font-size: 32rpx;
+}

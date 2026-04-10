@@ -1,0 +1,109 @@
+/* pages/aiService/aiService.wxss */
+.chat-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #FFF8E7;
+}
+
+/* 聊天列表区 */
+.chat-list {
+  flex: 1;
+  padding: 20rpx;
+  box-sizing: border-box;
+}
+
+/* 通用聊天项容器 */
+.msg-left, .msg-right {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20rpx;
+  width: 100%;
+}
+
+/* 客服消息：左对齐 */
+.msg-left {
+  justify-content: flex-start;
+}
+
+/* 用户消息：右对齐 */
+.msg-right {
+  justify-content: flex-end;
+}
+
+/* 头像样式 */
+.avatar {
+  width: 70rpx;
+  height: 70rpx;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* 气泡通用样式 */
+.bubble {
+  max-width: 550rpx;
+  padding: 20rpx 25rpx;
+  border-radius: 30rpx;
+  font-size: 30rpx;
+  line-height: 1.5;
+  word-wrap: break-word;
+  word-break: break-all;
+}
+
+/* 客服气泡（白色，左） */
+.bubble-ai {
+  background: #FFFFFF;
+  color: #333333;
+  margin-left: 15rpx;
+  border-bottom-left-radius: 8rpx;
+}
+
+/* 用户气泡（黄色，右） */
+.bubble-user {
+  background: #FFD15C;
+  color: #FFFFFF;
+  margin-right: 15rpx;
+  border-bottom-right-radius: 8rpx;
+}
+
+.content {
+  display: block;
+}
+
+/* 底部输入区 */
+.input-bar {
+  display: flex;
+  align-items: center;
+  padding: 20rpx;
+  background: #FFFFFF;
+  border-top: 1rpx solid #EEEEEE;
+}
+
+.input-box {
+  flex: 1;
+  height: 70rpx;
+  padding: 0 25rpx;
+  border-radius: 35rpx;
+  background: #F5F5F5;
+  font-size: 28rpx;
+  margin-right: 20rpx;
+  box-sizing: border-box;
+}
+
+.send-btn {
+  width: 140rpx;
+  height: 70rpx;
+  line-height: 70rpx;
+  background: #FFD15C;
+  color: #FFFFFF;
+  border-radius: 35rpx;
+  font-size: 28rpx;
+  font-weight: 500;
+  border: none;
+  padding: 0;
+}
+
+.send-btn[disabled] {
+  background: #F0E6CC;
+  color: #FFFFFF;
+}

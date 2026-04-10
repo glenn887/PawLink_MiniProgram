@@ -1,0 +1,173 @@
+<view class="container">
+  <view class="content">
+    <view class="section">
+      <text class="section-title">引言</text>
+      <text class="section-text">
+        文创平台（以下统称"我们"）非常重视您的个人信息和隐私保护。本隐私政策旨在向您说明我们如何收集、使用、存储和保护您的个人信息，以及您享有的相关权利。
+      </text>
+      <text class="section-text">
+        请您在使用我们的服务前，仔细阅读并了解本隐私政策。如您不同意本政策的任何内容，请停止使用我们的服务。
+      </text>
+    </view>
+
+    <view class="section">
+      <text class="section-title">一、信息收集</text>
+      <text class="section-text">
+        1.1 您主动提供的信息：
+      </text>
+      <text class="section-text">
+        （1）注册账户时提供的信息：手机号码、密码等；
+      </text>
+      <text class="section-text">
+        （2）完善个人资料时提供的信息：昵称、头像、性别、生日等；
+      </text>
+      <text class="section-text">
+        （3）下单交易时提供的信息：收货地址、联系电话等；
+      </text>
+      <text class="section-text">
+        （4）联系客服或参与活动时提供的其他信息。
+      </text>
+      <text class="section-text">
+        1.2 您在使用服务时自动采集的信息：
+      </text>
+      <text class="section-text">
+        （1）设备信息：设备型号、操作系统版本、唯一设备标识符等；
+      </text>
+      <text class="section-text">
+        （2）日志信息：浏览记录、点击记录、搜索关键词、IP地址等；
+      </text>
+      <text class="section-text">
+        （3）位置信息：基于您授权的GPS定位或网络定位获取的位置信息。
+      </text>
+    </view>
+
+    <view class="section">
+      <text class="section-title">二、信息使用</text>
+      <text class="section-text">
+        2.1 我们将使用您的信息用于：
+      </text>
+      <text class="section-text">
+        （1）为您提供商品展示、交易、物流配送等服务；
+      </text>
+      <text class="section-text">
+        （2）进行用户身份验证、安全检测等安全保障；
+      </text>
+      <text class="section-text">
+        （3）向您推送个性化的商品推荐、活动优惠等信息；
+      </text>
+      <text class="section-text">
+        （4）改善和优化我们的服务体验；
+      </text>
+      <text class="section-text">
+        （5）根据法律法规要求进行信息公示或配合监管。
+      </text>
+    </view>
+
+    <view class="section">
+      <text class="section-title">三、信息共享</text>
+      <text class="section-text">
+        3.1 未经您同意，我们不会与任何第三方共享您的个人信息，但以下情况除外：
+      </text>
+      <text class="section-text">
+        （1）向您提供服务的合作伙伴，如物流服务商、支付机构等；
+      </text>
+      <text class="section-text">
+        （2）根据法律法规、司法程序或政府主管部门的要求；
+      </text>
+      <text class="section-text">
+        （3）用于保护我们的合法权益、防止欺诈等违法行为；
+      </text>
+      <text class="section-text">
+        （4）您明确授权同意的情形。
+      </text>
+    </view>
+
+    <view class="section">
+      <text class="section-title">四、信息存储</text>
+      <text class="section-text">
+        4.1 我们存储您个人信息的服务器位于中华人民共和国境内。
+      </text>
+      <text class="section-text">
+        4.2 您的个人信息将保存至账户注销后的合理期限，除非法律另有要求。
+      </text>
+      <text class="section-text">
+        4.3 我们采用合理的安全措施保护您的个人信息，防止数据遭到未经授权的访问、修改、泄露或损坏。
+      </text>
+    </view>
+
+    <view class="section">
+      <text class="section-title">五、信息安全</text>
+      <text class="section-text">
+        5.1 我们采用行业标准的安全防护措施，包括：
+      </text>
+      <text class="section-text">
+        （1）数据加密传输（HTTPS/SSL）；
+      </text>
+      <text class="section-text">
+        （2）数据备份与灾难恢复；
+      </text>
+      <text class="section-text">
+        （3）访问权限控制与审计；
+      </text>
+      <text class="section-text">
+        （4）定期安全漏洞扫描与修复。
+      </text>
+    </view>
+
+    <view class="section">
+      <text class="section-title">六、您的权利</text>
+      <text class="section-text">
+        6.1 访问和修改个人信息：您可以在"我的-个人资料"中查看和修改您的个人信息。
+      </text>
+      <text class="section-text">
+        6.2 删除个人信息：您可以联系我们申请删除您的个人信息（法律法规另有规定的除外）。
+      </text>
+      <text class="section-text">
+        6.3 撤回同意：您可以通过关闭相关功能或联系客服撤回您之前授权同意的内容。
+      </text>
+      <text class="section-text">
+        6.4 注销账户：您可以在"我的-账号设置"中申请注销账户，注销后您的信息将被删除。
+      </text>
+    </view>
+
+    <view class="section">
+      <text class="section-title">七、未成年人保护</text>
+      <text class="section-text">
+        7.1 我们非常重视对未成年人信息的保护。如果您是未满18周岁的未成年人，请在监护人的陪同下阅读本政策，并在取得监护人的同意后使用我们的服务。
+      </text>
+      <text class="section-text">
+        7.2 如您是未满14周岁的未成年人，请勿使用我们的服务。
+      </text>
+    </view>
+
+    <view class="section">
+      <text class="section-title">八、隐私政策更新</text>
+      <text class="section-text">
+        8.1 我们可能会不时更新本隐私政策。更新后的隐私政策将在本平台上公布，重大变更我们会通过弹窗、推送通知等方式提醒您。
+      </text>
+      <text class="section-text">
+        8.2 如您不同意更新后的隐私政策，有权停止使用我们的服务。
+      </text>
+    </view>
+
+    <view class="section">
+      <text class="section-title">九、联系我们</text>
+      <text class="section-text">
+        如您对本隐私政策有任何疑问、意见或建议，请通过以下方式联系我们：
+      </text>
+      <text class="section-text">
+        客服热线：400-888-8888
+      </text>
+      <text class="section-text">
+        邮箱：privacy@wenchuang.com
+      </text>
+      <text class="section-text">
+        工作时间：周一至周五 9:00-18:00
+      </text>
+    </view>
+
+    <view class="footer">
+      <text class="footer-text">更新日期：2026年3月1日</text>
+    </view>
+  </view>
+</view>

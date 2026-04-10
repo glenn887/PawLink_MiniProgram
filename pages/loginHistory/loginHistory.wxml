@@ -1,0 +1,33 @@
+<view class="container">
+  <view class="history-list">
+    <block wx:for="{{loginHistory}}" wx:key="id">
+      <view class="history-item {{item.isCurrent ? 'current' : ''}}">
+        <view class="history-info">
+          <view class="device-row">
+            <text class="device-icon">{{item.deviceType === 'mobile' ? '📱' : '💻'}}</text>
+            <text class="device-name">{{item.deviceName}}</text>
+            <text wx:if="{{item.isCurrent}}" class="current-tag">当前设备</text>
+          </view>
+          <text class="login-location">{{item.location}}</text>
+          <text class="login-time">{{item.loginTime}}</text>
+        </view>
+        <view class="login-status">
+          <text class="status-icon">{{item.status === 'success' ? '✓' : '✗'}}</text>
+          <text class="status-text">{{item.statusText}}</text>
+        </view>
+      </view>
+    </block>
+
+    <!-- 空状态 -->
+    <view class="empty-state" wx:if="{{loginHistory.length === 0}}">
+      <text class="empty-icon">📋</text>
+      <text class="empty-text">暂无登录记录</text>
+    </view>
+  </view>
+
+  <!-- 安全提示 -->
+  <view class="security-tip">
+    <text class="tip-title">安全提示</text>
+    <text class="tip-text">如果发现不是您本人的登录记录，建议您立即修改密码并联系客服。</text>
+  </view>
+</view>

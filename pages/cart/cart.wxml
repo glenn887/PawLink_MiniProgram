@@ -1,0 +1,63 @@
+<view class="container cart-container">
+  <!-- 购物车头部 -->
+  <view class="cart-header">
+    <text class="cart-title">购物车</text>
+    <text class="cart-count">共{{cartList.length}}件商品</text>
+  </view>
+
+  <!-- 空购物车状态 -->
+  <view wx:if="{{cartList.length === 0}}" class="empty-cart">
+    <image src="/images/empty-cart.png" mode="aspectFit" class="empty-image"></image>
+    <text class="empty-text">购物车空空如也</text>
+    <button class="btn-goto-mall" bindtap="gotoMall">去逛逛</button>
+  </view>
+
+  <!-- 购物车列表 -->
+  <scroll-view wx:else class="cart-list" scroll-y="true">
+    <view class="cart-item" wx:for="{{cartList}}" wx:key="id">
+      <!-- 选择框 -->
+      <view class="checkbox {{item.selected ? 'checked' : ''}}" bindtap="selectItem" data-index="{{index}}">
+        <text class="checkbox-icon">{{item.selected ? '✓' : ''}}</text>
+      </view>
+
+      <!-- 商品图片 -->
+      <image class="item-image" src="{{item.pic}}" mode="aspectFill"></image>
+
+      <!-- 商品信息 -->
+      <view class="item-info">
+        <text class="item-name">{{item.name}}</text>
+        <text class="item-price">¥{{item.price}}</text>
+      </view>
+
+      <!-- 数量控制 -->
+      <view class="num-control">
+        <button class="btn-num" bindtap="changeNum" data-index="{{index}}" data-type="minus">-</button>
+        <text class="num-text">{{item.num}}</text>
+        <button class="btn-num" bindtap="changeNum" data-index="{{index}}" data-type="plus">+</button>
+      </view>
+
+      <!-- 删除按钮 -->
+      <view class="delete-btn" bindtap="deleteItem" data-index="{{index}}">
+        <text>删除</text>
+      </view>
+    </view>
+  </scroll-view>
+
+  <!-- 底部结算栏 -->
+  <view wx:if="{{cartList.length > 0}}" class="bottom-bar">
+    <!-- 全选 -->
+    <view class="select-all" bindtap="selectAll">
+      <text class="checkbox-icon {{allSelected ? 'checked' : ''}}">{{allSelected ? '✓' : ''}}</text>
+      <text class="select-text">全选</text>
+    </view>
+
+    <!-- 价格和结算 -->
+    <view class="checkout-info">
+      <view class="price-section">
+        <text class="price-label">合计：</text>
+        <text class="price-text">¥{{totalPrice}}</text>
+      </view>
+      <button class="btn-checkout" bindtap="checkout">结算({{totalNum}})</button>
+    </view>
+  </view>
+</view>

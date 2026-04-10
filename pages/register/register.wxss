@@ -1,0 +1,150 @@
+.container {
+  min-height: 100vh;
+  background-color: #fffaf0;
+  padding: 0 60rpx;
+  box-sizing: border-box;
+}
+
+.logo-area {
+  padding-top: 80rpx;
+  text-align: center;
+  margin-bottom: 60rpx;
+}
+
+.logo-text {
+  display: block;
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #FFB800;
+  margin-bottom: 16rpx;
+}
+
+.logo-sub {
+  display: block;
+  font-size: 26rpx;
+  color: #999;
+}
+
+.register-form {
+  background-color: #fff;
+  border-radius: 24rpx;
+  padding: 40rpx;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.05);
+}
+
+.form-item {
+  display: flex;
+  align-items: center;
+  padding: 24rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+  margin-bottom: 10rpx;
+}
+
+.form-icon {
+  font-size: 36rpx;
+  margin-right: 20rpx;
+  width: 40rpx;
+  text-align: center;
+}
+
+.form-input {
+  flex: 1;
+  font-size: 30rpx;
+  color: #333;
+  height: 60rpx;
+  line-height: 60rpx;
+}
+
+.code-btn {
+  font-size: 24rpx;
+  color: #FFB800;
+  background-color: #FFF8E1;
+  padding: 12rpx 20rpx;
+  border-radius: 30rpx;
+  white-space: nowrap;
+  margin-left: 10rpx;
+}
+
+.code-btn.disabled {
+  color: #ccc;
+  background-color: #f5f5f5;
+}
+
+/* 协议勾选 */
+.agreement-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 30rpx;
+  font-size: 24rpx;
+}
+
+.checkbox-wrapper {
+  display: flex;
+  align-items: center;
+  margin-right: 8rpx;
+}
+
+.checkbox {
+  width: 32rpx;
+  height: 32rpx;
+  border: 2rpx solid #ccc;
+  border-radius: 6rpx;
+  margin-right: 10rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkbox.checked {
+  background-color: #FFB800;
+  border-color: #FFB800;
+}
+
+.check-icon {
+  color: #fff;
+  font-size: 22rpx;
+  font-weight: bold;
+}
+
+.agreement-text {
+  color: #666;
+}
+
+.link {
+  color: #FFB800;
+}
+
+.and-text {
+  color: #666;
+  margin: 0 4rpx;
+}
+
+.btn-register {
+  width: 100%;
+  height: 88rpx;
+  line-height: 88rpx;
+  background-color: #FFB800;
+  color: #fff;
+  font-size: 32rpx;
+  border-radius: 44rpx;
+  margin-top: 40rpx;
+}
+
+.login-tip {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40rpx;
+}
+
+.tip-text {
+  font-size: 26rpx;
+  color: #999;
+}
+
+.link-text {
+  font-size: 26rpx;
+  color: #FFB800;
+  margin-left: 8rpx;
+}

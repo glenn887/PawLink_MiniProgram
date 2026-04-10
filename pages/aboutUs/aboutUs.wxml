@@ -1,0 +1,6 @@
+<view class="container">
+  <view class="about-content">
+    <image class="logo" src="/images/logo.png" mode="aspectFit"></image>
+    <text class="about-text">{{aboutText}}</text>
+  </view>
+</view>

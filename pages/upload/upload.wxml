@@ -1,0 +1,26 @@
+<view class="container">
+  <view class="upload-area">
+    <!-- 有图片时：渲染图片列表 -->
+    <block wx:if="{{imgList.length > 0}}">
+      <view class="img-list">
+        <view class="img-item" wx:for="{{imgList}}" wx:key="index" bindtap="previewImage" data-index="{{index}}">
+          <image src="{{item}}" mode="aspectFill"></image>
+          <view class="del-btn" catchtap="deleteImage" data-index="{{index}}" catchtouchstart="deleteImage">×</view>
+        </view>
+      </view>
+
+      <!-- 底部操作按钮区 -->
+      <view class="btn-group">
+        <button class="btn-secondary" bindtap="continueUpload">继续上传图片</button>
+        <button class="btn-primary" bindtap="confirmUpload">确认上传</button>
+      </view>
+    </block>
+
+    <!-- 无图片时：显示空状态和上传按钮 -->
+    <view wx:else class="empty-state">
+      <image class="camera-icon" src="/images/camera.png" mode="aspectFit"></image>
+      <view class="empty-tip">暂无图片，请上传</view>
+      <button class="btn-upload" bindtap="chooseImage">上传图片</button>
+    </view>
+  </view>
+</view>

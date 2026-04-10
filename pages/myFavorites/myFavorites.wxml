@@ -1,0 +1,20 @@
+<view class="container">
+  <!-- 收藏列表 -->
+  <view class="collect-list" wx:if="{{collectList.length > 0}}">
+    <view class="collect-item" wx:for="{{collectList}}" wx:key="id" bindtap="toDetail" data-id="{{item.id}}">
+      <image src="{{item.pic}}" mode="aspectFill" class="collect-img"></image>
+      <view class="collect-info">
+        <text class="collect-name">{{item.name}}</text>
+        <text class="collect-price">¥{{item.price}}</text>
+      </view>
+      <view class="collect-delete" catchtap="deleteCollect" data-id="{{item.id}}">×</view>
+    </view>
+  </view>
+  
+  <!-- 空状态 -->
+  <view class="empty-state" wx:else>
+    <text class="empty-icon">❤️</text>
+    <text class="empty-text">暂无收藏商品</text>
+    <text class="empty-hint">快去商城逛逛吧~</text>
+  </view>
+</view>
